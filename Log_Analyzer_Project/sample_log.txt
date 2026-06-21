@@ -1,0 +1,6 @@
+2026-06-21 10:15:20 INFO User login successful
+2026-06-21 10:16:45 ERROR Failed login attempt
+2026-06-21 10:17:10 INFO User logout
+2026-06-21 10:18:10 WARNING Suspicious activity detected
+2026-06-21 10:20:50 ERROR Database connection failed
+2026-06-21 10:22:30 INFO File uploaded
